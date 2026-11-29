@@ -48,8 +48,6 @@ apps:
     command: usr/bin/uddc
     desktop: uddc.desktop
     extensions: [gnome]
-    environment:
-      HOME: $SNAP_USER_DATA
     plugs: *plugs
 
 plugs:

@@ -12,4 +12,4 @@ if [ -z "$UMU_FOLDERS_PATH" ]; then
     fi
 fi
 
-exec "$@"
+exec "$SNAP/bin/proot" -b "$XDG_RUNTIME_DIR/bwrap:/run/user/$(id -u)/bwrap" "$@"
