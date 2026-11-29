@@ -26,9 +26,6 @@ apps:
     extensions: [gnome]
     environment:
       HOME: $SNAP_USER_COMMON
-      PYTHONPATH: $SNAP/usr/lib/python3/dist-packages:$SNAP/gnome-platform/usr/lib/python3/dist-packages
-      BWRAP: $SNAP/bin/bwrap
-      PRESSURE_VESSEL_BWRAP: $SNAP/bin/bwrap
     plugs: &plugs
       - audio-playback
       - network

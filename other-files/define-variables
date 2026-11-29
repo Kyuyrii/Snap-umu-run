@@ -12,4 +12,8 @@ if [ -z "$UMU_FOLDERS_PATH" ]; then
     fi
 fi
 
+export BWRAP="$SNAP/bin/bwrap"
+
+export PRESSURE_VESSEL_BWRAP="$SNAP/bin/bwrap"
+
 exec "$SNAP/bin/proot" -b "$XDG_RUNTIME_DIR/bwrap:/run/user/$(id -u)/bwrap" "$@"
