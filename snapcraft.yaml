@@ -45,6 +45,8 @@ apps:
     command: usr/bin/uddc
     desktop: uddc.desktop
     extensions: [gnome]
+    environment:
+      PYTHONPATH: $SNAP/usr/lib/python3/dist-packages:$SNAP/gnome-platform/usr/lib/python3/dist-packages
     plugs: *plugs
 
 plugs:
@@ -71,7 +73,7 @@ parts:
   uddc-dependencies:
     after: [umu-run-dependencies]
     plugin: nil
-    stage-packages: [yad, icoutils]
+    stage-packages: [yad, icoextract, python3-pil]
     prime:
       - -usr/bin/bwrap
 
