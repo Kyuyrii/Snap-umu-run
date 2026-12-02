@@ -85,7 +85,7 @@ parts:
       craftctl default
       mkdir -p "$CRAFT_PART_INSTALL/bin"
       curl -fsSL -o "$CRAFT_PART_INSTALL/bin/proot" \
-        "https://github.com/selkies-project/proot-next/releases/download/0.3.9/proot-$(uname -m)"
+        "https://github.com/selkies-project/proot-next/releases/download/0.3.11/proot-$(uname -m)"
       chmod +x "$CRAFT_PART_INSTALL/bin/proot"
       ln -sf proot "$CRAFT_PART_INSTALL/bin/bwrap"
 
